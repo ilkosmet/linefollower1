@@ -16,26 +16,29 @@ test elk onderdeel apart met de [proof of concepts](../code/proof%20of%20concept
 lijm de twee N20-motoren onderaan achteraan de experimenteerprint (7×9 cm) vast  
 
 ### stap 4
-soldeer alle componenten op hun plaats op de print:
+bevestig de hoofdcomponenten op hun plaats:
 * Arduino Nano in het midden
-* DRV8833 en elco 220 µF achteraan bij de motoren
-* HM-10, startknop, kalibreerknop, LED's met weerstanden en de spanningsdeler 1 kΩ / 2 kΩ
-* aan/uit-schakelaar
-* QTR-8A onderaan de voorkant, sensoren naar beneden, op ca. 3 mm van de grond  
+* DRV8833 achteraan bij de motoren
+* HM-10
+* QTR-8A onderaan de voorkant, sensoren naar beneden, op ca. 3 mm van de grond
+* batterijhouder bovenaan achteraan  
 
 ### stap 5
-bevestig de batterijhouder bovenaan achteraan  
+leg de bedrading tussen de hoofdcomponenten volgens het [elektronisch schema](../technische%20tekeningen/elektronisch):
+* DRV8833: IN1 = D9, IN2 = D10, IN3 = D6, IN4 = D5, VCC = Vbat, EEP = 5V, GND
+* motoren: OUT1/OUT2 en OUT3/OUT4
+* QTR-8A: 1..8 = A0..A7, IR = D4, VCC = 5V, GND
+* HM-10: TXD = D11, VCC = 5V, GND
+* batterij - naar GND  
 
 ### stap 6
-verbind alles met elkaar volgens het [elektronisch schema](../technische%20tekeningen/elektronisch):
-* DRV8833: IN1 = D9, IN2 = D10, IN3 = D6, IN4 = D5, VCC = Vbat, EEP = 5V, GND
-* motoren: OUT1/OUT2 en OUT3/OUT4, met een condensator van 100 nF over elke motor
-* QTR-8A: 1..8 = A0..A7, IR = D4, VCC = 5V, GND
-* HM-10: TXD = D11, RXD = D12 via spanningsdeler 1 kΩ / 2 kΩ, VCC = 5V, GND
+soldeer de overige onderdelen:
+* condensator van 100 nF over elke motor
+* elco 220 µF tussen Vbat en GND
+* spanningsdeler voor de HM-10: D12 → 1 kΩ → RXD, RXD → 2 kΩ → GND
 * startknop tussen D2 en GND, kalibreerknop tussen D3 en GND
 * LED1 op D7 en LED2 op D8, elk via 220 Ω naar GND
-* batterij + via de aan/uit-schakelaar naar Vbat (VIN van de Nano en VCC van de DRV8833), batterij - naar GND
-* elco 220 µF tussen Vbat en GND  
+* aan/uit-schakelaar tussen batterij + en Vbat (VIN van de Nano en VCC van de DRV8833)  
 
 ### stap 7
 druk de wielen op de motorassen en draai een schroef met ronde kop onderaan vooraan in de print als glijpunt  

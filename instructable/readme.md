@@ -32,7 +32,7 @@ soldeer de verbindingen volgens het [elektronisch schema](../technische%20tekeni
 soldeer een condensator van 100 nF over de aansluitingen van elke motor  
 
 ### stap 7
-bevestig de twee N20-motoren onderaan achteraan de print met dubbelzijdige tape en verbind ze met OUT1/OUT2 en OUT3/OUT4 van de DRV8833  
+lijm de twee N20-motoren onderaan achteraan de print vast en verbind ze met OUT1/OUT2 en OUT3/OUT4 van de DRV8833  
 
 ### stap 8
 druk de wielen op de motorassen  

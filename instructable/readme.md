@@ -13,15 +13,16 @@ test elk onderdeel apart met de [proof of concepts](../code/proof%20of%20concept
 * draadloze communicatie met de HM-10  
 
 ### stap 3
-soldeer alle componenten op hun plaats op de experimenteerprint (7×9 cm):
+lijm de twee N20-motoren onderaan achteraan de experimenteerprint (7×9 cm) vast  
+
+### stap 4
+soldeer alle componenten op hun plaats op de print:
 * Arduino Nano in het midden
 * DRV8833 en elco 220 µF achteraan bij de motoren
+* condensator van 100 nF over elke motor
 * HM-10, startknop, kalibreerknop, LED's met weerstanden en de spanningsdeler 1 kΩ / 2 kΩ
 * aan/uit-schakelaar
 * QTR-8A onderaan de voorkant, sensoren naar beneden, op ca. 3 mm van de grond  
-
-### stap 4
-lijm de twee N20-motoren onderaan achteraan de print vast en soldeer over elke motor een condensator van 100 nF  
 
 ### stap 5
 bevestig de batterijhouder bovenaan achteraan  

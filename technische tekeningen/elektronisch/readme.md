@@ -21,6 +21,6 @@ Volledig schema van de lijnvolger, getekend in EasyEDA Pro: [schema_lijnvolger.p
 | startknop | | D2 (naar GND) |
 | kalibreerknop | | D3 (naar GND) |
 | LED1 / LED2 | via 220 Ω | D7 / D8 |
-| batterij 2× 18650 | via aan/uit-schakelaar | VIN (Vbat) |
+| batterij 2× 18650 | via aan/uit-schakelaar in de batterijhouder | VIN (Vbat) |
 
 Over elke motor staat een ontstoringscondensator van 100 nF.

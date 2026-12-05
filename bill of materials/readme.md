@@ -14,13 +14,12 @@
 | 9 | Weerstand 1 kΩ | 1/4 W, set van 100, spanningsdeler Bluetooth (TinyTronics 007636) | nieuw | € 2,00 | 1 | € 2,00 |
 | 10 | Experimenteerprint 7×9 cm | Dubbelzijdig, draagt alle elektronica (TinyTronics 000425) | nieuw | € 1,50 | 1 | € 1,50 |
 | 11 | 18650 Li-ion batterij | BAK N18650CL-29, 2900 mAh | recup | € 3,25 | 2 | € 6,50 |
-| 12 | Batterijhouder | 2× 18650, met losse draden | recup | € 1,50 | 1 | € 1,50 |
-| 13 | Aan/uit-schakelaar | Kleine schuifschakelaar voor printplaat | recup | € 0,20 | 1 | € 0,20 |
-| 14 | Drukknop | Tactile pushbutton 6×6 mm (start en kalibreren) | recup | € 0,10 | 2 | € 0,20 |
-| 15 | LED 5 mm | Statusleds | recup | € 0,10 | 2 | € 0,20 |
-| 16 | Weerstand 220 Ω | 1/4 W, voorschakelweerstand leds | recup | € 0,05 | 2 | € 0,10 |
-| 17 | Weerstand 2 kΩ | 1/4 W, spanningsdeler Bluetooth | recup | € 0,05 | 1 | € 0,05 |
-| 18 | Montagedraad | Soepele draad 0,14 mm², ca. 5 m | recup | € 0,60/m | 5 | € 3,00 |
-| | | | | | **Totaal** | **€ 85,30** |
+| 12 | Batterijhouder | 2× 18650, met ingebouwde aan/uit-schakelaar en losse draden | recup | € 1,50 | 1 | € 1,50 |
+| 13 | Drukknop | Tactile pushbutton 6×6 mm (start en kalibreren) | recup | € 0,10 | 2 | € 0,20 |
+| 14 | LED 5 mm | Statusleds | recup | € 0,10 | 2 | € 0,20 |
+| 15 | Weerstand 220 Ω | 1/4 W, voorschakelweerstand leds | recup | € 0,05 | 2 | € 0,10 |
+| 16 | Weerstand 2 kΩ | 1/4 W, spanningsdeler Bluetooth | recup | € 0,05 | 1 | € 0,05 |
+| 17 | Montagedraad | Soepele draad 0,14 mm², ca. 5 m | recup | € 0,60/m | 5 | € 3,00 |
+| | | | | | **Totaal** | **€ 85,10** |
 
 Prijzen inclusief btw, zonder verzendkosten. Prijzen van recup-onderdelen zijn richtprijzen (TinyTronics).

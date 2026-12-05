@@ -7,7 +7,7 @@ De robot heeft twee programma's (zie [code/finaal](../code/finaal)):
 ### opladen / vervangen batterijen
 De robot werkt op **2× 18650 Li-ion-batterijen** (3,7 V per cel, samen ± 7,4 V) in een batterijhouder.
 
-1. Zet de robot **uit** met de aan/uit-schakelaar.
+1. Zet de robot **uit** met de aan/uit-schakelaar op de batterijhouder.
 2. Haal de batterijen uit de houder.
 3. Laad ze op in een lader voor Li-ion 18650-cellen (laadspanning 4,2 V per cel). Laad nooit in een lader voor AA/AAA-batterijen.
 4. Plaats ze terug en let op de **polariteit**: de + van de batterij aan de + van de houder. Verkeerd om plaatsen kan de elektronica beschadigen.
@@ -99,8 +99,8 @@ Hiermee reed de robot 3 rondes op het parcours van 4018 mm, gemiddeld ca. 0,66 m
 * De knop werkt via een hardware-interrupt, dus hij reageert altijd meteen, ook tijdens het rijden.
 
 **lijnvolger_pd:**
-* Zet de robot op de lijn en zet hem **aan** met de aan/uit-schakelaar.
+* Zet de robot op de lijn en zet hem **aan** met de aan/uit-schakelaar op de batterijhouder.
 * LED1 knippert 3 s. Daarna vertrekt de robot.
-* Stoppen: zet de robot uit met de aan/uit-schakelaar.
+* Stoppen: zet de robot uit met de aan/uit-schakelaar op de batterijhouder.
 
 **Veiligheidsstop (beide versies):** de robot stopt vanzelf als hij de lijn langer dan 0,8 s kwijt is, of als hij opgetild wordt (bijna alle sensoren zwart). Beide LED's knipperen dan. Bij lijnvolger_bluetooth start je opnieuw met de startknop. Bij lijnvolger_pd zet je de robot uit en terug aan.

@@ -10,7 +10,7 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 | onderdeel | aansluiting |
 |-----------|-------------|
-| 2× 18650 | via de aan/uit-schakelaar naar Vbat (± 7,4 V) |
+| 2× 18650 | via de aan/uit-schakelaar (in de batterijhouder) naar Vbat (± 7,4 V) |
 | Arduino Nano | VIN = Vbat, GND gemeenschappelijk |
 | DRV8833 | VCC = Vbat, met elco 220 µF naar GND (buffer motorvoeding) |
 | | EEP (enable) = 5 V van de Nano: driver altijd actief |

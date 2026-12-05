@@ -21,7 +21,7 @@ bevestig de hoofdcomponenten op hun plaats:
 * DRV8833 achteraan bij de motoren
 * HM-10
 * QTR-8A onderaan de voorkant, sensoren naar beneden, op ca. 3 mm van de grond
-* batterijhouder bovenaan achteraan  
+* batterijhouder (met ingebouwde aan/uit-schakelaar) bovenaan achteraan  
 
 ### stap 5
 lijm de twee N20-motoren onderaan achteraan de print vast
@@ -32,7 +32,7 @@ leg de bedrading tussen de hoofdcomponenten volgens het [elektronisch schema](..
 * motoren: OUT1/OUT2 en OUT3/OUT4
 * QTR-8A: 1..8 = A0..A7, IR = D4, VCC = 5V, GND
 * HM-10: TXD = D11, VCC = 5V, GND
-* batterij - naar GND  
+* batterij + naar Vbat (VIN van de Nano en VCC van de DRV8833), batterij - naar GND  
 
 ### stap 7
 soldeer de overige onderdelen:
@@ -41,7 +41,6 @@ soldeer de overige onderdelen:
 * spanningsdeler voor de HM-10: D12 → 1 kΩ → RXD, RXD → 2 kΩ → GND
 * startknop tussen D2 en GND, kalibreerknop tussen D3 en GND
 * LED1 op D7 en LED2 op D8, elk via 220 Ω naar GND
-* aan/uit-schakelaar tussen batterij + en Vbat (VIN van de Nano en VCC van de DRV8833)  
 
 ### stap 8
 druk de wielen op de motorassen en draai een schroef met ronde kop onderaan vooraan in de print als glijpunt  

@@ -13,7 +13,7 @@ test elk onderdeel apart met de [proof of concepts](../code/proof%20of%20concept
 * draadloze communicatie met de HM-10  
 
 ### stap 3
-lijm de twee N20-motoren onderaan achteraan de experimenteerprint (7×9 cm) vast  
+leg alle onderdelen op de experimenteerprint (7×9 cm) en bepaal waar alles moet komen  
 
 ### stap 4
 bevestig de hoofdcomponenten op hun plaats:
@@ -24,6 +24,9 @@ bevestig de hoofdcomponenten op hun plaats:
 * batterijhouder bovenaan achteraan  
 
 ### stap 5
+lijm de twee N20-motoren onderaan achteraan de print vast
+
+### stap 6
 leg de bedrading tussen de hoofdcomponenten volgens het [elektronisch schema](../technische%20tekeningen/elektronisch):
 * DRV8833: IN1 = D9, IN2 = D10, IN3 = D6, IN4 = D5, VCC = Vbat, EEP = 5V, GND
 * motoren: OUT1/OUT2 en OUT3/OUT4
@@ -31,7 +34,7 @@ leg de bedrading tussen de hoofdcomponenten volgens het [elektronisch schema](..
 * HM-10: TXD = D11, VCC = 5V, GND
 * batterij - naar GND  
 
-### stap 6
+### stap 7
 soldeer de overige onderdelen:
 * condensator van 100 nF over elke motor
 * elco 220 µF tussen Vbat en GND
@@ -40,19 +43,19 @@ soldeer de overige onderdelen:
 * LED1 op D7 en LED2 op D8, elk via 220 Ω naar GND
 * aan/uit-schakelaar tussen batterij + en Vbat (VIN van de Nano en VCC van de DRV8833)  
 
-### stap 7
+### stap 8
 druk de wielen op de motorassen en draai een schroef met ronde kop onderaan vooraan in de print als glijpunt  
 
-### stap 8
+### stap 9
 controleer met een multimeter op kortsluiting tussen Vbat, 5V en GND, en plaats daarna 2 opgeladen 18650-batterijen  
 
-### stap 9
+### stap 10
 installeer de [Arduino IDE](https://www.arduino.cc/en/software) en verbind de Nano met een USB-kabel  
 
-### stap 10
+### stap 11
 kies in de Arduino IDE: **Tools → Board → Arduino Nano**, **Processor → ATmega328P** (bij een kloon: ATmega328P (Old Bootloader)) en de juiste **Port**  
 
-### stap 11
+### stap 12
 upload het [testprogramma](../code/basis/testprogramma/testprogramma.ino) en test alle onderdelen op de robot via de Serial Monitor (9600 baud):
 * test 1: LED's
 * test 2: knoppen
@@ -60,19 +63,19 @@ upload het [testprogramma](../code/basis/testprogramma/testprogramma.ino) en tes
 * test 4: motoren (wielen van de grond)
 * test 5: Bluetooth  
 
-### stap 12
+### stap 13
 draaien de motoren in de verkeerde richting, pas dan `RICHTING_A` / `RICHTING_B` aan in de code (1 of -1)  
 
-### stap 13
+### stap 14
 open de [finale code](../code/finaal) (`lijnvolger_pd` of `lijnvolger_bluetooth`), klik op **Verify** (compileren) en daarna op **Upload**  
 
-### stap 14
+### stap 15
 zet de robot op de lijn en start hem volgens de [gebruiksaanwijzing](../gebruiksaanwijzing)  
 
-### stap 15
+### stap 16
 stuurt de robot weg van de lijn in plaats van ernaartoe, zet dan `STUUR_RICHTING` op de andere waarde (1 of -1)  
 
-### stap 16
+### stap 17
 tune de regeling:
 * begin met een lage snelheid en verhoog Kp tot de robot de lijn volgt
 * verhoog Kd tot het slingeren verdwijnt

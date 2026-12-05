@@ -6,10 +6,6 @@ Autonome lijnvolger, gebouwd als syntheseproject (HOGENT). De robot volgt een zw
 
 🎥 [Video: de lijnvolger rijdt op het parcours](images/lijnvolger_rijdt.mp4)
 
-| bovenaanzicht | onderaanzicht | achteraanzicht |
-|---|---|---|
-| ![bovenaanzicht](images/bovenaanzicht.jpg) | ![onderaanzicht](images/onderaanzicht.jpg) | ![achteraanzicht](images/achteraanzicht.jpg) |
-
   
 ## specifications
 

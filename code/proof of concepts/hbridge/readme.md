@@ -10,11 +10,12 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 | onderdeel | aansluiting |
 |-----------|-------------|
-| Arduino Nano | voeding via USB of via de batterijen |
-| DRV8833 | VM = batterijspanning (2× 18650), GND gemeenschappelijk met de Nano |
-| | AIN1 = D10, AIN2 = D9 (motor A, links) |
-| | BIN1 = D6, BIN2 = D5 (motor B, rechts) |
-| | AOUT1/AOUT2 = motor A, BOUT1/BOUT2 = motor B |
+| 2× 18650 | via de aan/uit-schakelaar naar Vbat (± 7,4 V) |
+| Arduino Nano | VIN = Vbat, GND gemeenschappelijk |
+| DRV8833 | VCC = Vbat, met elco 220 µF naar GND (buffer motorvoeding) |
+| | EEP (enable) = 5 V van de Nano: driver altijd actief |
+| | IN1 = D9, IN2 = D10 → OUT1/OUT2 = motor A |
+| | IN3 = D6, IN4 = D5 → OUT3/OUT4 = motor B |
 | 2× N20-motor | 100 nF ontstoringscondensator over elke motor |
 
 Alle vier de ingangen van de DRV8833 hangen aan PWM-pinnen van de Nano. Zo kan de snelheid in beide richtingen traploos geregeld worden.
@@ -23,11 +24,13 @@ Alle vier de ingangen van de DRV8833 hangen aan PWM-pinnen van de Nano. Zo kan d
 
 Per motor wordt de ene ingang met PWM (`analogWrite`, 0..255) aangestuurd en de andere ingang LOW gezet:
 
-| IN1 | IN2 | motor |
+| IN1 (D9) | IN2 (D10) | motor A |
 |-----|-----|-------|
-| PWM | LOW | vooruit, snelheid = PWM |
-| LOW | PWM | achteruit, snelheid = PWM |
+| PWM | LOW | draait in de ene richting, snelheid = PWM |
+| LOW | PWM | draait in de andere richting, snelheid = PWM |
 | LOW | LOW | stil (vrijloop) |
+
+Voor motor B werkt dit hetzelfde met IN3 (D6) en IN4 (D5).
 
 In de code zit dit in één functie `zetMotor(pinX, pinY, s)` met `s` van -255 (volle kracht achteruit) tot 255 (volle kracht vooruit).
 

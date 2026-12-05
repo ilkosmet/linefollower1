@@ -79,12 +79,4 @@ stuurt de robot weg van de lijn in plaats van ernaartoe, zet dan `STUUR_RICHTING
 tune de regeling:
 * begin met een lage snelheid en verhoog Kp tot de robot de lijn volgt
 * verhoog Kd tot het slingeren verdwijnt
-* verhoog de snelheid telkens met 10 tot de robot in de bochten bijna de lijn verliest  
-
-<br />
-
-![zijaanzicht](../images/zijaanzicht.jpg)
-
-| bovenaanzicht | onderaanzicht | achteraanzicht |
-|---|---|---|
-| ![bovenaanzicht](../images/bovenaanzicht.jpg) | ![onderaanzicht](../images/onderaanzicht.jpg) | ![achteraanzicht](../images/achteraanzicht.jpg) |
+* verhoog de snelheid telkens met 10 tot de robot in de bochten bijna de lijn verliest

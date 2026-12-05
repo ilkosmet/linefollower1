@@ -20,6 +20,8 @@ Opmerkingen:
 (enkel bij **lijnvolger_bluetooth**)
 
 #### verbinding maken
+> **Belangrijk:** er werd bewust gekozen voor de HM-10 omdat deze module met een **iPhone** gekoppeld kan worden. De HM-10 werkt met Bluetooth Low Energy (BLE), en dat wordt door iPhones ondersteund. Klassieke Bluetooth-modules zoals de HC-05 of HC-06 werken **niet** met een iPhone, enkel met Android of een laptop.
+
 De robot gebruikt een **HM-10**: dat is Bluetooth Low Energy (BLE). Hij verschijnt **niet** in de gewone Bluetooth-instellingen van de gsm. Gebruik de app **LightBlue** (iOS en Android).
 
 1. Zet de robot aan.

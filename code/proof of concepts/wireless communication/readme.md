@@ -26,6 +26,9 @@ Instellingen in LightBlue:
 
 ### opmerkingen
 
+> **Belangrijk:** er werd bewust gekozen voor de HM-10 omdat deze module met een **iPhone** gekoppeld kan worden. De HM-10 werkt met Bluetooth Low Energy (BLE), en dat wordt door iPhones ondersteund. Klassieke Bluetooth-modules zoals de HC-05 of HC-06 werken **niet** met een iPhone, enkel met Android of een laptop.
+
+
 * De HM-10 is **Bluetooth Low Energy**. Hij verschijnt niet in de gewone Bluetooth-instellingen van de gsm en werkt niet met klassieke Bluetooth-terminal-apps. Gebruik een BLE-app zoals LightBlue.
 * LightBlue stuurt geen Enter mee. De code beschouwt een bericht als compleet na 100 ms zonder nieuwe tekens.
 * TX en RX worden gekruist: TXD van de module gaat naar de RX-pin van de Arduino (D11) en omgekeerd.

@@ -9,23 +9,23 @@ Autonome lijnvolger, gebouwd als syntheseproject (HOGENT). De robot volgt een zw
   
 ## specifications
 
-microcontroller: Arduino Nano (ATmega328P, 16 MHz)
+microcontroller: Arduino Nano
 
-motors: 2× Aslong JGA12-N20-10 DC-motor met vertraging, 6 V, 1500 RPM, met Pololu wielen 32×7 mm
+motors: N20 6V 1500 RPM
 
-h-bridge: DRV8833 (dubbele H-brug)
+h-bridge: DRV8833
 
-sensors: Pololu QTR-8A, 8 analoge reflectiesensoren (QRE1113)
+sensors: QTR-8A
 
-batteries: 2× 18650 Li-ion (BAK N18650CL-29, 2900 mAh), in serie ± 7,4 V
+batteries: 2× 18650 Li-ion
 
-wireless communication: HM-10 Bluetooth 4.0 (BLE), app LightBlue
+wireless communication: HM-10 (BLE)
 
 distance sensor - motors: … mm
 
 weight: … g
 
-speed: gemiddeld ca. 0,66 m/s (3 rondes op het parcours van 4018 mm)
+speed: 0,66 m/s
 
 <br />
 

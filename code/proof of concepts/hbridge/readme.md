@@ -6,6 +6,8 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 ### hardware
 
+![aansluitschema](aansluitschema.svg)
+
 | onderdeel | aansluiting |
 |-----------|-------------|
 | Arduino Nano | voeding via USB of via de batterijen |

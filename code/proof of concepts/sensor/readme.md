@@ -6,6 +6,8 @@ minimale hard- en software die aantoont dat minimaal 6 sensoren onafhankelijk va
 
 ### hardware
 
+![aansluitschema](aansluitschema.svg)
+
 | onderdeel | aansluiting |
 |-----------|-------------|
 | Arduino Nano | voeding via USB |

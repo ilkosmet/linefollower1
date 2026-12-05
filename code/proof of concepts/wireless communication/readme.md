@@ -4,6 +4,8 @@ minimale hard- en software waarmee aangetoond wordt dat duplex kan gecommuniceer
 
 ### configuratie
 
+![aansluitschema](aansluitschema.svg)
+
 | onderdeel | aansluiting |
 |-----------|-------------|
 | Arduino Nano | voeding via USB |

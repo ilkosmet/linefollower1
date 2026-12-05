@@ -5,6 +5,8 @@ minimale hard- en software die de correcte werking van een start/stop drukknop a
 
 ### hardware
 
+![aansluitschema](aansluitschema.svg)
+
 | onderdeel | aansluiting |
 |-----------|-------------|
 | Arduino Nano | voeding via USB |

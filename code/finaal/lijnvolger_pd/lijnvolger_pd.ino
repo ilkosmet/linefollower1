@@ -1,10 +1,6 @@
 // ============================================================
 //  LIJNVOLGER - PD-regeling + veiligheidsstop (GETESTE RIJVERSIE)
 //  Arduino Nano + DRV8833 + QTR-8A
-//
-//  Batterij aan -> 3 s wachten (LED1 knippert) -> rijden
-//  Lijn te lang kwijt of alles zwart -> STOP (beide LED's knipperen)
-//  Getest: 3 rondes op parcours van 4018 mm, gemiddeld ca. 0,66 m/s
 // ============================================================
 
 // ---------- AFSTELLEN  ----------

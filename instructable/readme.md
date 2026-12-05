@@ -19,7 +19,6 @@ lijm de twee N20-motoren onderaan achteraan de experimenteerprint (7×9 cm) vast
 soldeer alle componenten op hun plaats op de print:
 * Arduino Nano in het midden
 * DRV8833 en elco 220 µF achteraan bij de motoren
-* condensator van 100 nF over elke motor
 * HM-10, startknop, kalibreerknop, LED's met weerstanden en de spanningsdeler 1 kΩ / 2 kΩ
 * aan/uit-schakelaar
 * QTR-8A onderaan de voorkant, sensoren naar beneden, op ca. 3 mm van de grond  
@@ -30,7 +29,7 @@ bevestig de batterijhouder bovenaan achteraan
 ### stap 6
 verbind alles met elkaar volgens het [elektronisch schema](../technische%20tekeningen/elektronisch):
 * DRV8833: IN1 = D9, IN2 = D10, IN3 = D6, IN4 = D5, VCC = Vbat, EEP = 5V, GND
-* motoren: OUT1/OUT2 en OUT3/OUT4
+* motoren: OUT1/OUT2 en OUT3/OUT4, met een condensator van 100 nF over elke motor
 * QTR-8A: 1..8 = A0..A7, IR = D4, VCC = 5V, GND
 * HM-10: TXD = D11, RXD = D12 via spanningsdeler 1 kΩ / 2 kΩ, VCC = 5V, GND
 * startknop tussen D2 en GND, kalibreerknop tussen D3 en GND
